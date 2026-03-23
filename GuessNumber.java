@@ -14,9 +14,26 @@ public class GuessNumber {
         return RANDOM.nextInt(101);
     }
 
+    private static void playGame() {
+        int numberToGuess = generateRandomNumber();
+        int userGuess = -1;
+
+        while (userGuess != numberToGuess) {
+            System.out.print("Enter your guess: ");
+            userGuess = Integer.parseInt(System.console().readLine());
+
+            if (userGuess < numberToGuess) {
+                System.out.println("Higher!");
+            } else if (userGuess > numberToGuess) {
+                System.out.println("Lower!");
+            } else {
+                System.out.println("Congratulations! You've guessed the number!");
+            }
+        }
+    }
+
     public static void main(String[] args) {
         showInstructions();
-        int targetNumber = generateRandomNumber();
-        System.out.println("Random number generated and stored.");
+        playGame();
     }
 }
