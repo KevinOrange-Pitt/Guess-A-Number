@@ -1,0 +1,22 @@
+Guess A Number (Java)
+
+Run Commands
+
+1. Open terminal in this project folder.
+2. Compile:
+
+```bash
+javac GuessNumber.java
+```
+
+3. Run:
+
+```bash
+java GuessNumber
+```
+
+Optional one-line command:
+
+```bash
+javac GuessNumber.java && java GuessNumber
+```
